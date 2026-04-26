@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
@@ -7,9 +6,9 @@ import UserDetails from './UserDetails'
 import ProductList from './ProductList'
 import CustomButton from './CustomButton'
 import Menu from './Menu'
+import Counter from './Counter'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
@@ -22,16 +21,12 @@ function App() {
         <div>
           <h1>Get started</h1>
           <CustomButton/>
+          <Counter/>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
+  
         <UserDetails name="Alice" isOnline={true} />
         <Menu/>        
         <ProductList/>
