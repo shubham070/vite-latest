@@ -9,6 +9,7 @@ import Menu from './Menu'
 import Counter from './Counter'
 import TodoList from './TodoList'
 import { ShoppingCart } from './ShoppingCart'
+ import CounterWithReducer from './counterWithReducer'
 
 function App() {
 
@@ -21,7 +22,8 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
 
-        <ShoppingCart/>
+        <CounterWithReducer/>
+        {/* <ShoppingCart/> */}
                   {/* <TodoList/> */}
 
         {/* <div>
