@@ -7,6 +7,8 @@ import ProductList from './ProductList'
 import CustomButton from './CustomButton'
 import Menu from './Menu'
 import Counter from './Counter'
+import TodoList from './TodoList'
+import { ShoppingCart } from './ShoppingCart'
 
 function App() {
 
@@ -18,18 +20,22 @@ function App() {
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
-        <div>
+
+        <ShoppingCart/>
+                  {/* <TodoList/> */}
+
+        {/* <div>
           <h1>Get started</h1>
           <CustomButton/>
           <Counter/>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
-        </div>
+        </div> */}
   
-        <UserDetails name="Alice" isOnline={true} />
+        {/* <UserDetails name="Alice" isOnline={true} />
         <Menu/>        
-        <ProductList/>
+        <ProductList/> */}
       </section>
 
       <div className="ticks"></div>
